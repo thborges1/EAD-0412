@@ -1,0 +1,14 @@
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\bin\Debug\net9.0\EAD 0412.exe
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\bin\Debug\net9.0\EAD 0412.deps.json
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\bin\Debug\net9.0\EAD 0412.runtimeconfig.json
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\bin\Debug\net9.0\EAD 0412.dll
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\bin\Debug\net9.0\EAD 0412.pdb
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\obj\Debug\net9.0\EAD 0412.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\obj\Debug\net9.0\EAD 0412.AssemblyInfoInputs.cache
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\obj\Debug\net9.0\EAD 0412.AssemblyInfo.cs
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\obj\Debug\net9.0\EAD 0412.csproj.CoreCompileInputs.cache
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\obj\Debug\net9.0\EAD 0412.dll
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\obj\Debug\net9.0\refint\EAD 0412.dll
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\obj\Debug\net9.0\EAD 0412.pdb
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\obj\Debug\net9.0\EAD 0412.genruntimeconfig.cache
+C:\Users\tntbu\OneDrive\Documentos\Desenvolvimento de Softwares\C#\EAD 0412\obj\Debug\net9.0\ref\EAD 0412.dll
